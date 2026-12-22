@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="willow-cricket" tvg-name="Willow" tvg-logo="https://cdn.cricgo.pro/channel/willow/logo.webp" group-title="CricGo",Willow
+https://playsza.ru/watch.php?id=willow<Capture>
+#EXTINF:-1 tvg-id="willow-2" tvg-name="Willow 2" tvg-logo="https://cdn.cricgo.pro/channel/willow-2/logo.webp" group-title="CricGo",Willow 2
+https://playsza.ru/watch.php?id=willowextra<Capture>
+#EXTINF:-1 tvg-id="star-sports-1" tvg-name="Star Sports 1" tvg-logo="https://cdn.cricgo.pro/channel/star-sports-1/logo.webp" group-title="CricGo",Star Sports 1
+https://playsza.ru/watch.php?id=starsp1<Capture>
+#EXTINF:-1 tvg-id="star-sports-1-hindi" tvg-name="Star Sports 1 Hindi" tvg-logo="https://cdn.cricgo.pro/channel/star-sports-1-hindi/logo.webp" group-title="CricGo",Star Sports 1 Hindi
+https://playsza.ru/watch.php?id=starsp3<Capture>
+#EXTINF:-1 tvg-id="star-sports-2" tvg-name="Star Sports 2" tvg-logo="https://cdn.cricgo.pro/channel/star-sports-2/logo.webp" group-title="CricGo",Star Sports 2
+https://playsza.ru/watch.php?id=starsp2<Capture>
+#EXTINF:-1 tvg-id="ptv-sports" tvg-name="PTV Sports" tvg-logo="https://cdn.cricgo.pro/channel/ptv-sports/logo.webp" group-title="CricGo",PTV Sports
+https://playsza.ru/watch.php?id=ptvsp<Capture>
+#EXTINF:-1 tvg-id="a-sports-hd" tvg-name="A Sports" tvg-logo="https://cdn.cricgo.pro/channel/a-sports/logo.webp" group-title="CricGo",A Sports
+https://playsza.ru/watch.php?id=asports<Capture>
+#EXTINF:-1 tvg-id="ten-sports" tvg-name="Ten Sports" tvg-logo="https://cdn.cricgo.pro/channel/ten-sports/logo.webp" group-title="CricGo",Ten Sports
+https://playsza.ru/watch.php?id=tensp<Capture>
+#EXTINF:-1 tvg-id="t-sports" tvg-name="T Sports" tvg-logo="https://cdn.cricgo.pro/channel/t-sports/logo.webp" group-title="CricGo",T Sports
+https://playsza.ru/watch.php?id=gtv<Capture>
+#EXTINF:-1 tvg-id="geo-super" tvg-name="Geo Super" tvg-logo="https://cdn.cricgo.pro/channel/geo-super/logo.webp" group-title="CricGo",Geo Super
+https://playsza.ru/watch.php?id=geosuper<Capture>
+#EXTINF:-1 tvg-id="astro-cricket" tvg-name="Astro Cricket" tvg-logo="https://cdn.cricgo.pro/channel/astro-cricket/logo.webp" group-title="CricGo",Astro Cricket
+https://playsza.ru/watch.php?id=astrocric<Capture>
+#EXTINF:-1 tvg-id="fox-sports-cricket" tvg-name="Fox Sports Cricket" tvg-logo="https://cdn.cricgo.pro/channel/fox-sports-cricket/logo.webp" group-title="CricGo",Fox Sports Cricket
+https://playsza.ru/watch.php?id=fox501<Capture>
+#EXTINF:-1 tvg-id="sony-sports-ten-5" tvg-name="Sony Sports Ten 5" tvg-logo="https://cdn.cricgo.pro/channel/sony-sports-ten-5/logo.webp" group-title="CricGo",Sony Sports Ten 5
+https://playsza.ru/watch.php?id=sonysix<Capture>
+#EXTINF:-1 tvg-id="sony-sports-ten-1" tvg-name="Sony Sports Ten 1" tvg-logo="https://cdn.cricgo.pro/channel/sony-sports-ten-1/logo.webp" group-title="CricGo",Sony Sports Ten 1
+https://playsza.ru/watch.php?id=ten1<Capture>
+#EXTINF:-1 tvg-id="sony-sports-ten-2" tvg-name="Sony Sports Ten 2" tvg-logo="https://cdn.cricgo.pro/channel/sony-sports-ten-2/logo.webp" group-title="CricGo",Sony Sports Ten 2
+https://playsza.ru/watch.php?id=ten2<Capture>
+#EXTINF:-1 tvg-id="sony-sports-ten-3" tvg-name="Sony Sports Ten 3" tvg-logo="https://cdn.cricgo.pro/channel/sony-sports-ten-3/logo.webp" group-title="CricGo",Sony Sports Ten 3
+https://playsza.ru/watch.php?id=ten3<Capture>
+#EXTINF:-1 tvg-id="sky-sports-cricket" tvg-name="Sky Sports Cricket" tvg-logo="https://cdn.cricgo.pro/channel/sky-sports-cricket/logo.webp" group-title="CricGo",Sky Sports Cricket
+https://playsza.ru/watch.php?id=crich2<Capture>
+#EXTINF:-1 tvg-id="supersport-cricket" tvg-name="SuperSport Cricket" tvg-logo="https://cdn.cricgo.pro/channel/supersport-cricket/logo.webp" group-title="CricGo",SuperSport Cricket
+https://playsza.ru/watch.php?id=osncric<Capture>
